@@ -1,0 +1,37 @@
+create database softwareriskdb;
+use softwareriskdb;
+
+
+CREATE TABLE users (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    name VARCHAR(100) NOT NULL,
+    email VARCHAR(100) UNIQUE NOT NULL,
+    password VARCHAR(100) NOT NULL,
+    role ENUM('remote_user', 'service_provider') NOT NULL
+);
+
+
+ALTER TABLE users ADD COLUMN gender ENUM('Male', 'Female', 'Other') NOT NULL;
+ALTER TABLE users ADD COLUMN country VARCHAR(100) NOT NULL;
+ALTER TABLE users ADD COLUMN state VARCHAR(100) NOT NULL;
+ALTER TABLE users ADD COLUMN city VARCHAR(100) NOT NULL;
+ALTER TABLE users ADD COLUMN address TEXT NOT NULL;
+ALTER TABLE users ADD COLUMN mobile VARCHAR(10) NOT NULL;
+
+
+CREATE TABLE softwarerisk (
+    fid int auto_increment,
+    SoftwareName VARCHAR(50),
+    Category VARCHAR(50),
+    Rating VARCHAR(50),
+    Reviews VARCHAR(50),
+    Size VARCHAR(50),
+    Installs VARCHAR(50),
+    AType VARCHAR(50),
+    Price VARCHAR(50),
+    ContentRating VARCHAR(50),
+    Generes VARCHAR(50),
+    LastUpdatedDate VARCHAR(50),
+    Label VARCHAR(50),
+    primary key (fid)
+);

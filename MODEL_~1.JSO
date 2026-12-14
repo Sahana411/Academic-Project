@@ -1,0 +1,1 @@
+{"Model Type": ["RandomForest", "XGBoost", "LogisticRegression", "SVM", "GradientBoosting"], "Accuracy": [0.32, 0.3315, 0.3215, 0.324, 0.327], "Saved Model": ["best_model.pkl", "best_model.pkl", "best_model.pkl", "best_model.pkl", "best_model.pkl"]}
